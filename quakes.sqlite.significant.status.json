@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-14T12:38:58.969826+00:00",
+  "checked_at": "2026-12-15T12:38:48.035671+00:00",
   "status": "fresh",
   "source": "ngdc",
   "detail": "Single source snapshot replacement",
   "start_year": 1900,
   "end_year": 2099,
-  "row_count": 4095
+  "row_count": 4097
 }
