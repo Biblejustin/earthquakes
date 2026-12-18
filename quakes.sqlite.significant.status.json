@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-17T12:38:45.065693+00:00",
-  "status": "retained_stale",
+  "checked_at": "2026-12-18T12:39:39.535142+00:00",
+  "status": "fresh",
   "source": "ngdc",
-  "detail": "HTTP Error 503: Service Unavailable",
+  "detail": "Single source snapshot replacement",
   "start_year": 1900,
   "end_year": 2099,
   "row_count": 4097
